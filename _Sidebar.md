@@ -1,4 +1,4 @@
 # Documentation
 
 ### Bots
-   [bot(<id>)](https://github.com/ThatTonybo/dbljs/wiki/Get Bot)
+   [bot(<id>)](https://github.com/ThatTonybo/dbljs/wiki/BOT)
